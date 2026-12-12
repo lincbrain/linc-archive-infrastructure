@@ -110,5 +110,5 @@ resource "aws_route53_record" "nifti-zarr" {
   name    = "nifti-zarr"
   type    = "CNAME"
   ttl     = "300"
-  records = ["neuroscales.github.io."] # GitHub Pages site for neuroscales/nifti-zarr-py
+  records = ["neuroscales.github.io."]
 }
