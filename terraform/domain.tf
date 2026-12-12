@@ -104,3 +104,11 @@ resource "aws_route53_record" "opticstream" {
   ttl     = "300"
   records = ["lincbrain.github.io."]
 }
+
+resource "aws_route53_record" "nifti-zarr" {
+  zone_id = aws_route53_zone.linc-brain-mit.zone_id
+  name    = "nifti-zarr"
+  type    = "CNAME"
+  ttl     = "300"
+  records = ["neuroscales.github.io."] # GitHub Pages site for neuroscales/nifti-zarr-py
+}
